@@ -3,6 +3,9 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 
+# Local-only (not on GitHub)
+FRONTEND_STUDY_MATERIAL.md
+
 # Editor
 .vscode/
 *.swp
