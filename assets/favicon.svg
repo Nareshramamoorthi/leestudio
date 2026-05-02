@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Lee Studio">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4E4A6"/>
+      <stop offset="0.5" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#B89221"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="58" height="58" rx="16" fill="#0B0B0B" stroke="url(#g)" stroke-width="2"/>
+  <path d="M19 45V19" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M19 45H38" stroke="url(#g)" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="45" cy="22" r="6" fill="url(#g)"/>
+</svg>

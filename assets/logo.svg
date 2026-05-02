@@ -1,0 +1,37 @@
+<svg width="520" height="140" viewBox="0 0 520 140" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lee Studio logo">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F4E4A6"/>
+      <stop offset="0.45" stop-color="#D4AF37"/>
+      <stop offset="1" stop-color="#B89221"/>
+    </linearGradient>
+    <filter id="softGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.4" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+        values="1 0 0 0 0
+                0 1 0 0 0
+                0 0 1 0 0
+                0 0 0 0.55 0" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Icon -->
+  <g transform="translate(18,18)" filter="url(#softGlow)">
+    <rect x="0.75" y="0.75" width="104.5" height="104.5" rx="26" fill="#0B0B0B" stroke="url(#gold)" stroke-width="1.5"/>
+    <path d="M26 78V28" stroke="url(#gold)" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M26 78H58.5" stroke="url(#gold)" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M75 32C69.3 32 64.7 36.6 64.7 42.3C64.7 48 69.3 52.6 75 52.6C80.7 52.6 85.3 48 85.3 42.3C85.3 36.6 80.7 32 75 32Z" fill="url(#gold)"/>
+    <path d="M64.5 74.5C64.5 64.6 72.4 56.6 82.3 56.6" stroke="url(#gold)" stroke-width="4.2" stroke-linecap="round"/>
+    <path d="M82.3 56.6C92.2 56.6 100.1 64.6 100.1 74.5" stroke="url(#gold)" stroke-width="4.2" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(140,44)">
+    <text x="0" y="34" font-family="Playfair Display, serif" font-size="44" font-weight="700" letter-spacing="0.02em" fill="url(#gold)">Lee Studio</text>
+    <text x="2" y="66" font-family="Inter, sans-serif" font-size="14" font-weight="500" letter-spacing="0.18em" fill="#BDBDBD">WHERE AI MEETS LUXURY CONTENT</text>
+  </g>
+</svg>
